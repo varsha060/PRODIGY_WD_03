@@ -32,3 +32,8 @@ Checks winning combinations
 Detects draw conditions
 Once a player wins or the game ends in a draw, the game stops.
 Click Restart Game to play again.
+
+👩‍💻 Author
+
+Varsha H L
+Frontend Developer | Web Development Enthusiast
